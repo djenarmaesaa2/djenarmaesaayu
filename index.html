@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuliner Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kuliner Nusantara</h1>
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#artikel">Artikel</a></li>
+                <li><a href="#menu">Menu & Harga</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main id="beranda">
+
+        <article id="artikel">
+            <h2>Makanan Khas Indonesia</h2>
+            <p>Indonesia dikenal sebagai negara dengan kekayaan kuliner yang luar biasa. Setiap daerah memiliki ciri khas rasa, bahan, dan cara memasak yang unik. Dari makanan pedas di Sumatera hingga cita rasa manis gurih di Jawa, semuanya menggugah selera.</p>
+
+            <div class="makanan">
+                <div class="menu-item">
+                    <img src="rendang.jpg" alt="Rendang">
+                    <h3>Rendang</h3>
+                    <p>Masakan khas Minangkabau berbahan dasar daging sapi yang dimasak lama dengan santan dan rempah-rempah hingga empuk dan gurih.</p>
+                </div>
+
+                <div class="menu-item">
+                    <img src="sate.jpeg" alt="Sate">
+                    <h3>Sate</h3>
+                    <p>Daging yang dibakar di atas bara api dan disajikan dengan bumbu kacang gurih-manis yang menggoda.</p>
+                </div>
+
+                <div class="menu-item">
+                    <img src="gudeg.jpg" alt="Gudeg">
+                    <h3>Gudeg</h3>
+                    <p>Makanan khas Yogyakarta dari nangka muda dimasak dengan santan, gula merah, dan daun jati hingga berwarna cokelat manis legit.</p>
+                </div>
+            </div>
+        </article>
+
+        <aside id="tentang">
+            <h2>Tentang Penulis</h2>
+            <img src="djenar.jpg" alt="Foto Penulis">
+            <p><strong>Djenar Maesa Ayu</strong></p>
+            <p>Food Blogger & Pecinta Kuliner Tradisional</p>
+            <p>Menjelajahi cita rasa Nusantara dan mengenalkan kuliner khas daerah kepada dunia.</p>
+        </aside>
+    </main>
+
+    <section id="menu" class="menu-harga">
+        <h2>Menu & Harga</h2>
+        <div class="daftar-menu">
+            <div class="item">
+                <span>Rendang</span>
+                <span>Rp 35.000</span>
+            </div>
+            <div class="item">
+                <span>Sate Ayam</span>
+                <span>Rp 25.000</span>
+            </div>
+            <div class="item">
+                <span>Gudeg Jogja</span>
+                <span>Rp 20.000</span>
+            </div>
+            <div class="item">
+                <span>Soto Lamongan</span>
+                <span>Rp 18.000</span>
+            </div>
+            <div class="item">
+                <span>Pempek Palembang</span>
+                <span>Rp 22.000</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>Ingin berbagi cerita kuliner atau memberikan saran? Silakan kirim pesan melalui form di bawah ini.</p>
+        <form>
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" name="nama" placeholder="Nama lengkap Anda" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Email Anda" required>
+
+            <label for="pesan">Pesan:</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Kuliner Nusantara | Dibuat oleh Djenar Maesa Ayu</p>
+    </footer>
+
+</body>
+</html>
